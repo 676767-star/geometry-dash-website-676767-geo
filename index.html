@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Geometry Dash</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <canvas id="gameCanvas"></canvas>
+        <div class="hud">
+            <div class="hud-item">
+                <span>Attempts: </span>
+                <span id="attempts">0</span>
+            </div>
+            <div class="hud-item">
+                <span>Progress: </span>
+                <span id="progress">0%</span>
+            </div>
+        </div>
+        <div class="menu" id="menu">
+            <h1>GEOMETRY DASH</h1>
+            <p>Click or Press SPACE to Start</p>
+            <button onclick="startGame()">PLAY</button>
+        </div>
+        <div class="game-over" id="gameOver">
+            <h2>LEVEL FAILED</h2>
+            <p id="failMessage"></p>
+            <p>Attempts: <span id="failAttempts">0</span></p>
+            <button onclick="restartLevel()">RETRY</button>
+        </div>
+        <div class="level-complete" id="levelComplete">
+            <h2>LEVEL COMPLETE!</h2>
+            <p>Great job! You passed the level!</p>
+            <p>Attempts: <span id="completeAttempts">0</span></p>
+            <button onclick="nextLevel()">NEXT LEVEL</button>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
